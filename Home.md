@@ -1,0 +1,1 @@
+It curently doesnt work since it isnt linked to the real hosts file. 
